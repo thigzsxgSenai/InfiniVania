@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfiniVania</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="sigil">✦</span><div><h1>INFINIVANIA</h1><small>O castelo não tem fim.</small></div></div>
+      <div class="hud">
+        <span>♥ <b id="lives">3</b></span>
+        <span>◆ <b id="souls">0</b></span>
+        <span>FASE <b id="stage">01</b></span>
+      </div>
+    </header>
+    <section class="screen-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Jogo InfiniVania"></canvas>
+      <div class="overlay" id="startScreen">
+        <div class="panel">
+          <p class="eyebrow">UMA AVENTURA GÓTICA</p>
+          <h2>INFINI<span>VANIA</span></h2>
+          <p> atravesse as ruínas, derrote criaturas da noite e encontre a saída do castelo.</p>
+          <button id="startBtn">INICIAR JOGO</button>
+          <small>← → mover · Espaço pular · X atacar</small>
+        </div>
+      </div>
+      <div class="overlay hidden" id="endScreen">
+        <div class="panel">
+          <p class="eyebrow">A NOITE AINDA NÃO ACABOU</p>
+          <h2 id="endTitle">FIM DE JOGO</h2>
+          <p id="endText">As sombras venceram desta vez.</p>
+          <button id="restartBtn">TENTAR NOVAMENTE</button>
+        </div>
+      </div>
+      <div class="toast" id="toast">PORTÃO ABERTO</div>
+    </section>
+    <footer><span>INFINIVANIA · DEMO 01</span><span>Derrote inimigos e alcance o portal dourado.</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
